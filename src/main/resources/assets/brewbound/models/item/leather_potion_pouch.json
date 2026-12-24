@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "brewbound:item/leather_potion_pouch",
+    "layer1": "brewbound:item/leather_potion_pouch_overlay"
+  }
+}

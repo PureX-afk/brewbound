@@ -1,0 +1,12 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "panacea",
+  "effect_a": "minecraft:regeneration",
+  "effect_b": "minecraft:instant_health",
+  "catalyst": "minecraft:ghast_tear",
+  "color": 16115368,
+  "outputs": [
+    { "id": "minecraft:instant_health", "duration": 1, "amplifier": 1 },
+    { "id": "brewbound:cleansing", "duration": 600, "amplifier": 0 }
+  ]
+}

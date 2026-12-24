@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "tidecallers_elixir",
+  "effect_a": "minecraft:water_breathing",
+  "effect_b": "minecraft:speed",
+  "catalyst": "minecraft:prismarine_crystals",
+  "color": 2668744,
+  "outputs": [
+    { "id": "minecraft:water_breathing", "duration": 4800, "amplifier": 0 },
+    { "id": "minecraft:dolphins_grace", "duration": 2400, "amplifier": 0 },
+    { "id": "minecraft:night_vision", "duration": 4800, "amplifier": 0 }
+  ]
+}

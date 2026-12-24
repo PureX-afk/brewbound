@@ -1,0 +1,26 @@
+{
+  "parent": "brewbound:root",
+  "display": {
+    "icon": {
+      "id": "brewbound:alchemy_table"
+    },
+    "title": {
+      "translate": "advancement.brewbound.alchemy_table.title"
+    },
+    "description": {
+      "translate": "advancement.brewbound.alchemy_table.desc"
+    }
+  },
+  "criteria": {
+    "craft_alchemy_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "brewbound:alchemy_table"
+          }
+        ]
+      }
+    }
+  }
+}

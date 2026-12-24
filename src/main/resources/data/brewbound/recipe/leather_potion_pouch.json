@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "G": "minecraft:glass_bottle"
+  },
+  "pattern": [
+    "SLS",
+    "LGL",
+    "LLL"
+  ],
+  "result": {
+    "id": "brewbound:leather_potion_pouch"
+  }
+}

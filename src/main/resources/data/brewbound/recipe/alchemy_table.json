@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:brewing_stand",
+    "C": "minecraft:cauldron",
+    "A": "minecraft:amethyst_shard",
+    "D": "minecraft:cobbled_deepslate",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "ABA",
+    "PCP",
+    "DDD"
+  ],
+  "result": {
+    "id": "brewbound:alchemy_table"
+  }
+}

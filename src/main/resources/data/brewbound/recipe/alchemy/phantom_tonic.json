@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "phantom_tonic",
+  "effect_a": "minecraft:invisibility",
+  "effect_b": "minecraft:slow_falling",
+  "catalyst": "minecraft:phantom_membrane",
+  "color": 7042229,
+  "outputs": [
+    { "id": "minecraft:invisibility", "duration": 3600, "amplifier": 0 },
+    { "id": "minecraft:slow_falling", "duration": 2400, "amplifier": 0 },
+    { "id": "minecraft:night_vision", "duration": 3600, "amplifier": 0 }
+  ]
+}

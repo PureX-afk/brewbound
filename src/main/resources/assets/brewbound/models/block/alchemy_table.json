@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "brewbound:block/alchemy_table_top",
+    "bottom": "brewbound:block/alchemy_table_bottom",
+    "front": "brewbound:block/alchemy_table_front",
+    "side": "brewbound:block/alchemy_table_side",
+    "particle": "brewbound:block/alchemy_table_front"
+  }
+}

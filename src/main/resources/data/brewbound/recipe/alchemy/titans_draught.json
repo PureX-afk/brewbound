@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "titans_draught",
+  "effect_a": "minecraft:resistance",
+  "effect_b": "minecraft:strength",
+  "catalyst": "minecraft:obsidian",
+  "color": 6179706,
+  "outputs": [
+    { "id": "minecraft:resistance", "duration": 1800, "amplifier": 0 },
+    { "id": "minecraft:absorption", "duration": 2400, "amplifier": 1 },
+    { "id": "minecraft:strength", "duration": 1800, "amplifier": 0 }
+  ]
+}

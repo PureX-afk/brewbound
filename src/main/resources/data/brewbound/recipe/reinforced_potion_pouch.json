@@ -1,0 +1,18 @@
+{
+  "type": "brewbound:pouch_upgrade",
+  "category": "equipment",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "A": "minecraft:amethyst_shard",
+    "R": "minecraft:blaze_rod",
+    "P": "brewbound:leather_potion_pouch"
+  },
+  "pattern": [
+    "IAI",
+    "RPR",
+    "IAI"
+  ],
+  "result": {
+    "id": "brewbound:reinforced_potion_pouch"
+  }
+}

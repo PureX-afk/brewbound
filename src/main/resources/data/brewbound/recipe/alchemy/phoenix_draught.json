@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "phoenix_draught",
+  "effect_a": "minecraft:fire_resistance",
+  "effect_b": "minecraft:regeneration",
+  "catalyst": "minecraft:golden_apple",
+  "color": 16747562,
+  "outputs": [
+    { "id": "minecraft:fire_resistance", "duration": 3600, "amplifier": 0 },
+    { "id": "minecraft:regeneration", "duration": 1200, "amplifier": 0 },
+    { "id": "minecraft:absorption", "duration": 2400, "amplifier": 1 }
+  ]
+}

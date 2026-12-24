@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "brewbound",
+  "version": "${version}",
+  "name": "Brewbound",
+  "description": "Stack potions to 16, carry them in upgradeable pouches, brew curated combinations, enchant potions, and push tiers up to Level V.",
+  "authors": [
+    "Brewbound"
+  ],
+  "license": "MIT",
+  "icon": "assets/brewbound/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.brewbound.BrewboundMod"
+    ],
+    "client": [
+      "com.brewbound.client.BrewboundClient"
+    ]
+  },
+  "mixins": [
+    "brewbound.mixins.json",
+    {
+      "config": "brewbound.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.1",
+    "java": ">=25",
+    "fabric-api": ">=0.145.4+26.1.1"
+  }
+}

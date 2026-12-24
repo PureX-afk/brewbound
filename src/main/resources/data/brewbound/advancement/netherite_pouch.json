@@ -1,0 +1,27 @@
+{
+  "parent": "brewbound:craft_pouch",
+  "display": {
+    "icon": {
+      "id": "brewbound:netherite_potion_pouch"
+    },
+    "title": {
+      "translate": "advancement.brewbound.netherite_pouch.title"
+    },
+    "description": {
+      "translate": "advancement.brewbound.netherite_pouch.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "netherite_pouch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "brewbound:netherite_potion_pouch"
+          }
+        ]
+      }
+    }
+  }
+}

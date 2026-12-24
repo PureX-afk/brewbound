@@ -1,0 +1,26 @@
+{
+  "parent": "brewbound:root",
+  "display": {
+    "icon": {
+      "id": "brewbound:leather_potion_pouch"
+    },
+    "title": {
+      "translate": "advancement.brewbound.pouch.title"
+    },
+    "description": {
+      "translate": "advancement.brewbound.pouch.desc"
+    }
+  },
+  "criteria": {
+    "craft_pouch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "brewbound:leather_potion_pouch"
+          }
+        ]
+      }
+    }
+  }
+}

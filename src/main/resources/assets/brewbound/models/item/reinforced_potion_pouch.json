@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "brewbound:item/reinforced_potion_pouch"
+  }
+}

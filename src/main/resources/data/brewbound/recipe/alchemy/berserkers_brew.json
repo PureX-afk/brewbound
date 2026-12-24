@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "berserkers_brew",
+  "effect_a": "minecraft:strength",
+  "effect_b": "minecraft:speed",
+  "catalyst": "minecraft:blaze_rod",
+  "color": 13119912,
+  "outputs": [
+    { "id": "minecraft:strength", "duration": 2400, "amplifier": 0 },
+    { "id": "minecraft:haste", "duration": 2400, "amplifier": 0 },
+    { "id": "brewbound:lifesteal", "duration": 1800, "amplifier": 0 }
+  ]
+}

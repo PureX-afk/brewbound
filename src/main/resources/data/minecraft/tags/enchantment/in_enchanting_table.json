@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "brewbound:potency_surge",
+    "brewbound:chronos",
+    "brewbound:quick_sip",
+    "brewbound:selective_splash"
+  ]
+}

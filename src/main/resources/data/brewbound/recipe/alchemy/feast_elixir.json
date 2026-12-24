@@ -1,0 +1,13 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "feast_elixir",
+  "effect_a": "minecraft:regeneration",
+  "effect_b": "minecraft:speed",
+  "catalyst": "minecraft:golden_carrot",
+  "color": 15120460,
+  "outputs": [
+    { "id": "minecraft:saturation", "duration": 40, "amplifier": 0 },
+    { "id": "minecraft:haste", "duration": 3600, "amplifier": 0 },
+    { "id": "minecraft:speed", "duration": 3600, "amplifier": 0 }
+  ]
+}

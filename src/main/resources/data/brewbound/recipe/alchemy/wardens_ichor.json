@@ -1,0 +1,12 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "wardens_ichor",
+  "effect_a": "minecraft:night_vision",
+  "effect_b": "minecraft:strength",
+  "catalyst": "minecraft:echo_shard",
+  "color": 1474698,
+  "outputs": [
+    { "id": "minecraft:strength", "duration": 2400, "amplifier": 0 },
+    { "id": "brewbound:true_sight", "duration": 2400, "amplifier": 0 }
+  ]
+}

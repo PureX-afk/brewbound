@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "brewbound:leather_potion_pouch"
+    },
+    "title": {
+      "translate": "advancement.brewbound.root.title"
+    },
+    "description": {
+      "translate": "advancement.brewbound.root.desc"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:glass_bottle",
+              "minecraft:potion",
+              "minecraft:brewing_stand"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "brewbound:alchemy_mixing",
+  "brew_id": "volatile_venom",
+  "effect_a": "minecraft:poison",
+  "effect_b": "minecraft:instant_damage",
+  "catalyst": "minecraft:magma_cream",
+  "color": 7915570,
+  "outputs": [
+    { "id": "minecraft:poison", "duration": 600, "amplifier": 0 },
+    { "id": "brewbound:corrosion", "duration": 900, "amplifier": 0 }
+  ]
+}
